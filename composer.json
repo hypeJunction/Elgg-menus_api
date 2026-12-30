@@ -1,6 +1,5 @@
 {
     "name": "hypejunction/menus_api",
-    "version": "3.0.0",
     "type": "elgg-plugin",
     "description": "Menus API",
     "homepage": "http://hypejunction.com",
